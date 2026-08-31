@@ -1,9 +1,3 @@
----
-zhihu-title: 国行国内写入国外esim，每月0.98$，可用于验证codex
-zhihu-topics:
-  - AITool
-zhihu-link: https://zhuanlan.zhihu.com/p/2077855878179508742/edit
----
 # 国行国内写入国外 eSIM，每月 0.98 美元，可用于验证 Codex
 
 本教程主要是想让读者在国内即可获取国外(美国)手机号，用于codex验证或其他用途。
